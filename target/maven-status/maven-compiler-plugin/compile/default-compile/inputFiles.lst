@@ -1,5 +1,6 @@
 /home/josepaz/JAVA/java-entrega-final/src/main/java/com/techlab/api_techlab/ApiTechlabApplication.java
 /home/josepaz/JAVA/java-entrega-final/src/main/java/com/techlab/api_techlab/config/CorsConfig.java
+/home/josepaz/JAVA/java-entrega-final/src/main/java/com/techlab/api_techlab/config/DataInitializer.java
 /home/josepaz/JAVA/java-entrega-final/src/main/java/com/techlab/api_techlab/controller/CategoriaController.java
 /home/josepaz/JAVA/java-entrega-final/src/main/java/com/techlab/api_techlab/controller/PedidoController.java
 /home/josepaz/JAVA/java-entrega-final/src/main/java/com/techlab/api_techlab/controller/ProductoController.java

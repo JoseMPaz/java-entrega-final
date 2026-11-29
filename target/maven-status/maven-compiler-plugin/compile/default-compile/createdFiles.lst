@@ -1,5 +1,6 @@
 com/techlab/api_techlab/dto/PedidoRequest.class
 com/techlab/api_techlab/config/CorsConfig.class
+com/techlab/api_techlab/config/DataInitializer.class
 com/techlab/api_techlab/exception/ProductoNoEncontradoException.class
 com/techlab/api_techlab/util/Validador.class
 com/techlab/api_techlab/dto/PedidoResponse.class

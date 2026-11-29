@@ -13,7 +13,13 @@ const campoId = document.getElementById("id");
 const campoNombre = document.getElementById("nombre");
 const campoPrecio = document.getElementById("precio");
 const campoStock = document.getElementById("stock");
+const campoImagen = document.getElementById("imagen");
 const campoCategoria = document.getElementById("categoria");
+
+// Imagen SVG local de respaldo (funciona siempre, sin depender de servidores externos)
+const IMAGEN_POR_DEFECTO = "data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://w3.org' width='240' height='150' viewBox='0 0 240 150'%3E%3Crect fill='%23e5e7eb' width='240' height='150'/%3E%3Ctext fill='%236b7280' font-family='Arial,sans-serif' font-size='14' font-weight='bold' x='50%25' y='50%25' text-anchor='middle' dominant-baseline='middle'%3ESin imagen%3C/text%3E%3C/svg%3E";
+
+
 
 // Productos que trajo la API (se usan para completar el formulario al editar)
 let productos = [];
@@ -92,8 +98,16 @@ function mostrarProductos() {
   let html = "";
 
   productos.forEach(p => {
+    const urlImagen = p.imagen && p.imagen.trim() !== "" ? p.imagen : IMAGEN_POR_DEFECTO;
+
     html += `
       <article class="tarjeta">
+        <img 
+          src="${urlImagen}" 
+          alt="${p.nombre}" 
+          onerror="this.onerror=null; this.src='${IMAGEN_POR_DEFECTO}';"
+          style="width: 100%; height: 150px; object-fit: cover; border-radius: 4px; margin-bottom: 10px;"
+        >
         <h3>${p.nombre}</h3>
         <p class="categoria">${p.categoria.nombre}</p>
         <p class="precio">$ ${p.precio}</p>
@@ -122,6 +136,7 @@ formulario.addEventListener("submit", function (evento) {
     nombre: campoNombre.value,
     precio: Number(campoPrecio.value),
     stock: Number(campoStock.value),
+    imagen: campoImagen && campoImagen.value.trim() !== "" ? campoImagen.value.trim() : null,
     categoria: { id: Number(campoCategoria.value) }
   };
 
@@ -177,6 +192,9 @@ function editarProducto(id) {
   campoNombre.value = p.nombre;
   campoPrecio.value = p.precio;
   campoStock.value = p.stock;
+  if (campoImagen) {
+    campoImagen.value = p.imagen || "";
+  }
   campoCategoria.value = p.categoria.id;
 
   tituloFormulario.textContent = "Editando producto " + p.id;
@@ -196,3 +214,4 @@ botonCancelar.addEventListener("click", limpiarFormulario);
 // Carga inicial
 cargarCategorias();
 cargarProductos();
+

@@ -18,17 +18,19 @@ public class Producto
     private String nombre;
     private BigDecimal precio;
     private int stock;
+    private String imagen; 
 
     @ManyToOne
     @JoinColumn(name = "categoria_id")
     private Categoria categoria;
 
-    public Producto(String nombre, BigDecimal precio, int stock, Categoria categoria) {
-        this.nombre = nombre;
-        this.precio = precio;
-        this.stock = stock;
-        this.categoria = categoria;
-    }
+    public Producto(String nombre, BigDecimal precio, int stock, String imagen, Categoria categoria) {
+    this.nombre = nombre;
+    this.precio = precio;
+    this.stock = stock;
+    this.imagen = imagen;
+    this.categoria = categoria;
+}
 
     // Constructor vacío: lo necesita JPA para crear los objetos al leer la base
     public Producto() 
@@ -84,6 +86,14 @@ public class Producto
     {
         this.categoria = categoria;
     }
+    
+    public String getImagen() {
+    	return imagen;
+	}
+
+	public void setImagen(String imagen) {
+		this.imagen = imagen;
+	}
 
     @Override
     public String toString() 

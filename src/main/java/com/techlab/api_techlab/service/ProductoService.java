@@ -76,6 +76,7 @@ public class ProductoService {
         p.setNombre(datos.getNombre());
         p.setPrecio(datos.getPrecio());
         p.setStock(datos.getStock());
+        p.setImagen(datos.getImagen()); 
         p.setCategoria(obtenerCategoria(datos));
 
         // Como p ya tiene un id existente, save() hace un UPDATE

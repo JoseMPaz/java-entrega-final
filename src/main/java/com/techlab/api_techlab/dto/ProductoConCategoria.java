@@ -8,13 +8,15 @@ public class ProductoConCategoria {
     private String nombre;
     private BigDecimal precio;
     private int stock;
+    private String imagen;
     private String categoria;
 
-    public ProductoConCategoria(int id, String nombre, BigDecimal precio, int stock, String categoria) {
+    public ProductoConCategoria(int id, String nombre, BigDecimal precio, int stock, String imagen, String categoria) {
         this.id = id;
         this.nombre = nombre;
         this.precio = precio;
         this.stock = stock;
+        this.imagen = imagen;
         this.categoria = categoria;
     }
 
@@ -34,7 +36,12 @@ public class ProductoConCategoria {
         return stock;
     }
 
+    public String getImagen() {
+        return imagen;
+    }
+
     public String getCategoria() {
         return categoria;
     }
 }
+
