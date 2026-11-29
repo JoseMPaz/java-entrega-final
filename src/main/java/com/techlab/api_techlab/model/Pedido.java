@@ -7,7 +7,14 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import lombok.Getter;
+import lombok.Setter;
+import lombok.NoArgsConstructor;
 
+
+@Getter
+@Setter
+@NoArgsConstructor
 @Entity
 public class Pedido {
 
@@ -18,7 +25,7 @@ public class Pedido {
     private BigDecimal total;
 
     // Constructor vacío: lo necesita JPA
-    public Pedido() {
+    /*public Pedido() {
     }
 
     public int getId() {
@@ -27,7 +34,7 @@ public class Pedido {
 
     public void setId(int id) {
         this.id = id;
-    }
+    }*/
 
     public LocalDateTime getFecha() {
         return fecha;

@@ -1,5 +1,6 @@
 package com.techlab.api_techlab.exception;
 
+import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
@@ -18,7 +19,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
  *
  * COMO LO RESUELVE
  * - @RestControllerAdvice marca esta clase como "asesora" de TODOS los
- * controladores: intercepta las excepciones que estos no capturaron.
+ * controladores: intercepta las excepciones que estos no captaron.
  * - @ExceptionHandler(X.class) marca el método que se ejecuta cuando se lanza
  * la excepción X. Recibe esa excepción como parámetro, por lo que puede usar
  * e.getMessage() para devolver el mensaje que escribió el servicio.
@@ -70,6 +71,15 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(PedidoNoEncontradoException.class)
     public ResponseEntity<String> manejarPedidoNoEncontrado(PedidoNoEncontradoException e) {
         return ResponseEntity.status(HttpStatus.NOT_FOUND).body(e.getMessage()); // 404
+    }
+
+    // DataIntegrityViolationException (lanzada por la base de datos cuando se intenta
+    // eliminar un registro referenciado por una clave foránea, como un producto en pedidos)
+    // -> 409 Conflict: no se puede completar la operación por conflicto de integridad.
+    @ExceptionHandler(DataIntegrityViolationException.class)
+    public ResponseEntity<String> manejarConflictoIntegridad(DataIntegrityViolationException e) {
+        return ResponseEntity.status(HttpStatus.CONFLICT)
+                .body("No se puede eliminar el producto porque figura en uno o más pedidos."); // 409
     }
 
 }

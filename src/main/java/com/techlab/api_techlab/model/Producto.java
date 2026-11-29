@@ -10,8 +10,8 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
 
 @Entity
-public class Producto {
-
+public class Producto 
+{
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int id;
@@ -31,51 +31,63 @@ public class Producto {
     }
 
     // Constructor vacío: lo necesita JPA para crear los objetos al leer la base
-    public Producto() {
+    public Producto() 
+    {
     }
 
-    public int getId() {
+    public int getId() 
+    {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(int id) 
+    {
         this.id = id;
     }
 
-    public String getNombre() {
+    public String getNombre() 
+    {
         return nombre;
     }
 
-    public void setNombre(String nombre) {
+    public void setNombre(String nombre) 
+    {
         this.nombre = nombre;
     }
 
-    public BigDecimal getPrecio() {
+    public BigDecimal getPrecio() 
+    {
         return precio;
     }
 
-    public void setPrecio(BigDecimal precio) {
+    public void setPrecio(BigDecimal precio) 
+    {
         this.precio = precio;
     }
 
-    public int getStock() {
+    public int getStock() 
+    {
         return stock;
     }
 
-    public void setStock(int stock) {
+    public void setStock(int stock) 
+    {
         this.stock = stock;
     }
 
-    public Categoria getCategoria() {
+    public Categoria getCategoria() 
+    {
         return categoria;
     }
 
-    public void setCategoria(Categoria categoria) {
+    public void setCategoria(Categoria categoria) 
+    {
         this.categoria = categoria;
     }
 
     @Override
-    public String toString() {
+    public String toString() 
+    {
         String nombreCategoria = (categoria != null) ? categoria.getNombre() : "sin categoría";
         return "ID: " + id +
                 " | " + nombre +
@@ -84,7 +96,8 @@ public class Producto {
                 " | Categoría: " + nombreCategoria;
     }
 
-    public void mostrar() {
+    public void mostrar() 
+    {
         System.out.println(this);
     }
 }
