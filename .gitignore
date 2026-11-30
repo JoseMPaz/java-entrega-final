@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+*.aux
+*.log
+*.out
+*.toc

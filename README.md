@@ -11,6 +11,9 @@ API REST desarrollada con **Java** y **Spring Boot** para la gestión de product
 
 ---
 
+## 0: Ejecución del proyecto completo
+Ver informe.pdf
+
 ## 🗄️ 1. Configuración de la Base de Datos
 Asegurate de que el servicio de MySQL esté activo. Luego, abrí una terminal en la carpeta raíz del proyecto y ejecutá el script de creación:
 
