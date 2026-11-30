@@ -4,7 +4,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:06 GMT
+Date: Mon, 30 Nov 2026 17:41:31 GMT
 
 [{"id":1,"nombre":"Bicicletas"},{"id":2,"nombre":"Repuestos"},{"id":3,"nombre":"Accesorios"}]HTTP/1.1 200 
 Vary: Origin
@@ -12,7 +12,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:06 GMT
+Date: Mon, 30 Nov 2026 17:41:31 GMT
 
 []HTTP/1.1 201 
 Vary: Origin
@@ -20,7 +20,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:06 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 {"nombre":"Bicicleta Mountain Bike","precio":350000,"stock":10,"imagen":"https://i.ibb.co/B27Nqh8b/bici.jpg","categoria":{"id":1,"nombre":"Bicicletas"},"id":1}HTTP/1.1 201 
 Vary: Origin
@@ -28,7 +28,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:06 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 {"nombre":"Casco Urbano","precio":45000,"stock":15,"imagen":"https://i.ibb.co/m5pSjMGt/casco.png","categoria":{"id":3,"nombre":"Accesorios"},"id":2}HTTP/1.1 201 
 Vary: Origin
@@ -36,7 +36,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:06 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 {"nombre":"Cadena Shimano","precio":25000,"stock":20,"imagen":"https://i.ibb.co/vv302LFB/cadena.jpg","categoria":{"id":2,"nombre":"Repuestos"},"id":3}HTTP/1.1 200 
 Vary: Origin
@@ -44,7 +44,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:06 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 {"nombre":"Bicicleta Mountain Bike","precio":350000.00,"stock":10,"imagen":"https://i.ibb.co/B27Nqh8b/bici.jpg","categoria":{"id":1,"nombre":"Bicicletas"},"id":1}HTTP/1.1 200 
 Vary: Origin
@@ -52,13 +52,13 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 {"nombre":"Bicicleta Mountain Bike Pro","precio":380000,"stock":8,"imagen":"https://i.ibb.co/fzc5M9Ws/bicipro.png","categoria":{"id":1,"nombre":"Bicicletas"},"id":1}HTTP/1.1 204 
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 HTTP/1.1 201 
 Vary: Origin
@@ -66,7 +66,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 {"nombre":"Caliper","precio":30000,"stock":6,"imagen":"https://i.ibb.co/xSbjNw1p/caliper.jpg","categoria":{"id":2,"nombre":"Repuestos"},"id":4}HTTP/1.1 200 
 Vary: Origin
@@ -74,7 +74,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 [{"nombre":"Bicicleta Mountain Bike Pro","precio":380000.00,"stock":8,"imagen":"https://i.ibb.co/fzc5M9Ws/bicipro.png","categoria":{"id":1,"nombre":"Bicicletas"},"id":1}]HTTP/1.1 200 
 Vary: Origin
@@ -82,7 +82,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 [{"nombre":"Bicicleta Mountain Bike Pro","precio":380000.00,"stock":8,"imagen":"https://i.ibb.co/fzc5M9Ws/bicipro.png","categoria":{"id":1,"nombre":"Bicicletas"},"id":1}]HTTP/1.1 200 
 Vary: Origin
@@ -90,7 +90,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 [{"nombre":"Bicicleta Mountain Bike Pro","precio":380000.00,"stock":8,"imagen":"https://i.ibb.co/fzc5M9Ws/bicipro.png","categoria":{"id":1,"nombre":"Bicicletas"},"id":1}]HTTP/1.1 200 
 Vary: Origin
@@ -98,7 +98,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 []HTTP/1.1 200 
 Vary: Origin
@@ -106,7 +106,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 3895000.00HTTP/1.1 200 
 Vary: Origin
@@ -114,7 +114,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
 [{"id":1,"nombre":"Bicicleta Mountain Bike Pro","precio":380000.00,"stock":8,"imagen":"https://i.ibb.co/fzc5M9Ws/bicipro.png","categoria":"Bicicletas"},{"id":2,"nombre":"Casco Urbano","precio":45000.00,"stock":15,"imagen":"https://i.ibb.co/m5pSjMGt/casco.png","categoria":"Accesorios"},{"id":4,"nombre":"Caliper","precio":30000.00,"stock":6,"imagen":"https://i.ibb.co/xSbjNw1p/caliper.jpg","categoria":"Repuestos"}]HTTP/1.1 201 
 Vary: Origin
@@ -122,31 +122,31 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
-{"id":1,"fecha":"2026-11-30T14:36:07.556157124","total":805000.00,"lineas":[{"productoId":1,"producto":"Bicicleta Mountain Bike Pro","cantidad":2,"precioUnitario":380000.00,"subtotal":760000.00},{"productoId":2,"producto":"Casco Urbano","cantidad":1,"precioUnitario":45000.00,"subtotal":45000.00}]}HTTP/1.1 200 
+{"id":1,"fecha":"2026-11-30T14:41:32.825525222","total":805000.00,"lineas":[{"productoId":1,"producto":"Bicicleta Mountain Bike Pro","cantidad":2,"precioUnitario":380000.00,"subtotal":760000.00},{"productoId":2,"producto":"Casco Urbano","cantidad":1,"precioUnitario":45000.00,"subtotal":45000.00}]}HTTP/1.1 200 
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:32 GMT
 
-[{"id":1,"fecha":"2026-11-30T14:36:07.556157","total":805000.00,"lineas":[{"productoId":1,"producto":"Bicicleta Mountain Bike Pro","cantidad":2,"precioUnitario":380000.00,"subtotal":760000.00},{"productoId":2,"producto":"Casco Urbano","cantidad":1,"precioUnitario":45000.00,"subtotal":45000.00}]}]HTTP/1.1 200 
+[{"id":1,"fecha":"2026-11-30T14:41:32.825525","total":805000.00,"lineas":[{"productoId":1,"producto":"Bicicleta Mountain Bike Pro","cantidad":2,"precioUnitario":380000.00,"subtotal":760000.00},{"productoId":2,"producto":"Casco Urbano","cantidad":1,"precioUnitario":45000.00,"subtotal":45000.00}]}]HTTP/1.1 200 
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: application/json
 Transfer-Encoding: chunked
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:33 GMT
 
-{"id":1,"fecha":"2026-11-30T14:36:07.556157","total":805000.00,"lineas":[{"productoId":1,"producto":"Bicicleta Mountain Bike Pro","cantidad":2,"precioUnitario":380000.00,"subtotal":760000.00},{"productoId":2,"producto":"Casco Urbano","cantidad":1,"precioUnitario":45000.00,"subtotal":45000.00}]}HTTP/1.1 404 
+{"id":1,"fecha":"2026-11-30T14:41:32.825525","total":805000.00,"lineas":[{"productoId":1,"producto":"Bicicleta Mountain Bike Pro","cantidad":2,"precioUnitario":380000.00,"subtotal":760000.00},{"productoId":2,"producto":"Casco Urbano","cantidad":1,"precioUnitario":45000.00,"subtotal":45000.00}]}HTTP/1.1 404 
 Vary: Origin
 Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: text/plain;charset=UTF-8
 Content-Length: 38
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:33 GMT
 
 No se encontro un pedido con el id 999HTTP/1.1 400 
 Vary: Origin
@@ -154,7 +154,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: text/plain;charset=UTF-8
 Content-Length: 65
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:33 GMT
 Connection: close
 
 Stock insuficiente para Casco Urbano: disponible 14, pedido 9999.HTTP/1.1 404 
@@ -163,7 +163,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: text/plain;charset=UTF-8
 Content-Length: 40
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:33 GMT
 
 No se encontro un producto con el id 999HTTP/1.1 400 
 Vary: Origin
@@ -171,7 +171,7 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: text/plain;charset=UTF-8
 Content-Length: 42
-Date: Mon, 30 Nov 2026 17:36:07 GMT
+Date: Mon, 30 Nov 2026 17:41:33 GMT
 Connection: close
 
 El pedido debe tener al menos un producto.HTTP/1.1 409 
@@ -180,6 +180,6 @@ Vary: Access-Control-Request-Method
 Vary: Access-Control-Request-Headers
 Content-Type: text/plain;charset=UTF-8
 Content-Length: 69
-Date: Mon, 30 Nov 2026 17:36:08 GMT
+Date: Mon, 30 Nov 2026 17:41:33 GMT
 
 No se puede eliminar el producto porque figura en uno o más pedidos.
