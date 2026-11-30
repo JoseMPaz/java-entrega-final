@@ -22,24 +22,23 @@ curl -i http://localhost:8080/productos
 # ---------------------------------------------------------------------
 curl -i -X POST http://localhost:8080/productos \
   -H "Content-Type: application/json" \
-  -d '{"nombre": "Bicicleta Mountain Bike", "precio": 350000, "stock": 10, "categoria": {"id": 1}}'
-
-
+  -d '{"nombre": "Bicicleta Mountain Bike", "precio": 350000, "stock": 10, "imagen": "https://i.ibb.co/B27Nqh8b/bici.jpg", "categoria": {"id": 1}}'
+  
 # ---------------------------------------------------------------------
 # 2B. POST crear producto 2 (Casco) -> 201 Created
 # (Necesario para probar pedidos con 2 productos distintos)
 # ---------------------------------------------------------------------
 curl -i -X POST http://localhost:8080/productos \
   -H "Content-Type: application/json" \
-  -d '{"nombre": "Casco Urbano", "precio": 45000, "stock": 15, "categoria": {"id": 3}}'
-
+  -d '{"nombre": "Casco Urbano", "precio": 45000, "stock": 15, "imagen": "https://i.ibb.co/m5pSjMGt/casco.png", "categoria": {"id": 3}}'
+  
 
 # ---------------------------------------------------------------------
 # 2C. POST crear producto 3 (Para borrar después) -> 201 Created
 # ---------------------------------------------------------------------
 curl -i -X POST http://localhost:8080/productos \
   -H "Content-Type: application/json" \
-  -d '{"nombre": "Cadena Shimano", "precio": 25000, "stock": 20, "categoria": {"id": 2}}'
+  -d '{"nombre": "Cadena Shimano", "precio": 25000, "stock": 20, "imagen": "https://i.ibb.co/vv302LFB/cadena.jpg", "categoria": {"id": 2}}'
 
 
 # ---------------------------------------------------------------------
@@ -53,13 +52,20 @@ curl -i http://localhost:8080/productos/1
 # ---------------------------------------------------------------------
 curl -i -X PUT http://localhost:8080/productos/1 \
   -H "Content-Type: application/json" \
-  -d '{"nombre": "Bicicleta Mountain Bike Pro", "precio": 380000, "stock": 8, "categoria": {"id": 1}}'
+  -d '{"nombre": "Bicicleta Mountain Bike Pro", "precio": 380000, "stock": 8, "imagen": "https://i.ibb.co/fzc5M9Ws/bicipro.png", "categoria": {"id": 1}}'
 
 
 # ---------------------------------------------------------------------
 # 5. DELETE eliminar producto 3 (que no tiene pedidos) -> 204 No Content
 # ---------------------------------------------------------------------
 curl -i -X DELETE http://localhost:8080/productos/3
+
+# ---------------------------------------------------------------------
+# 6. POST crear producto 4 (Caliper) -> 201 Created
+# ---------------------------------------------------------------------
+curl -i -X POST http://localhost:8080/productos \
+  -H "Content-Type: application/json" \
+  -d '{"nombre": "Caliper", "precio": 30000, "stock": 6, "imagen": "https://i.ibb.co/xSbjNw1p/caliper.jpg", "categoria": {"id": 4}}'
 
 
 # =====================================================================

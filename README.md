@@ -12,31 +12,32 @@ mysql -u root -p
 # Contraseña: root
 ```
 
-Crear la base de datos vacía:
+Crear la base de datos:
 ```sql
-CREATE DATABASE bikes_store;
-EXIT;
-```
-> **Nota:** Las tablas se crean automáticamente con JPA/Hibernate al iniciar el servidor por primera vez. Una vez levantado el backend, ejecutar lo siguiente en MySQL para cargar las categorías iniciales:
-```sql
-USE bikes_store;
-INSERT INTO categoria (nombre) VALUES ('Bicicletas'), ('Repuestos'), ('Accesorios');
+SOURCE crear_base_datos.sql
 EXIT;
 ```
 
 ## 2. Cómo ejecutar el Backend
 En una terminal dentro de la carpeta raíz del proyecto:
 ```bash
-chmod +x run.sh
-./run.sh
+chmod +x iniciar_backend.sh
+./iniciar_backend.sh
 ```
 *(En Windows ejecutar: `mvnw.cmd spring-boot:run`)*
 
 El servidor quedará disponible en `http://localhost:8080`.
 
-## 3. Cómo ejecutar el Frontend
+## 3. Pruebas automatizadas
+Con el servidor backend en ejecución, correr en otra terminal:
+```bash
+chmod +x pruebas_curl.sh
+./pruebas_curl.sh > resultado_pruebas_curl.txt
+```
+
+## 4. Cómo ejecutar el Frontend
 Para evitar bloqueos de CORS al consumir la API, abrir la carpeta `front` mediante un servidor local en el puerto `5500`:
-* **Con VS Code:** Clic derecho sobre `front/index.html` -> **Open with Live Server**.
+
 * **Con Python (desde la terminal):**
   ```bash
   cd front
@@ -44,12 +45,7 @@ Para evitar bloqueos de CORS al consumir la API, abrir la carpeta `front` median
   ```
 Luego abrir en el navegador: `http://localhost:5500`
 
-## 4. Pruebas automatizadas
-Con el servidor backend en ejecución, correr en otra terminal:
-```bash
-chmod +x pruebas_curl.sh
-./pruebas_curl.sh
-```
+
 
 ## 5. Lista de Endpoints
 
