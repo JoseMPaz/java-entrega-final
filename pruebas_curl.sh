@@ -65,7 +65,8 @@ curl -i -X DELETE http://localhost:8080/productos/3
 # ---------------------------------------------------------------------
 curl -i -X POST http://localhost:8080/productos \
   -H "Content-Type: application/json" \
-  -d '{"nombre": "Caliper", "precio": 30000, "stock": 6, "imagen": "https://i.ibb.co/xSbjNw1p/caliper.jpg", "categoria": {"id": 4}}'
+  -d '{"nombre": "Caliper", "precio": 30000, "stock": 6, "imagen": "https://i.ibb.co/xSbjNw1p/caliper.jpg", "categoria": {"id": 2}}'
+
 
 
 # =====================================================================
